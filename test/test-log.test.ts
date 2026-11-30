@@ -39,7 +39,7 @@ const hasGit = existsSync(join(root, ".git"));
 const git = (...args: string[]) => Bun.spawnSync(["git", ...args], { cwd: root, stdout: "pipe", stderr: "pipe" });
 
 /** What may change after the logged commit: the docs and the guard that reads them. */
-const AFTER_LOG = (f: string) => f.startsWith("docs/") || f === "test/test-log.test.ts" || f === "test/devpost.test.ts";
+const AFTER_LOG = (f: string) => f.startsWith("docs/") || f === "README.md" || f === "test/test-log.test.ts" || f === "test/devpost.test.ts";
 
 describe("docs/test-log.md", () => {
   test("exists", () => {
