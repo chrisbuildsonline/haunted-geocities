@@ -1,5 +1,5 @@
 {
-  "captured": "2026-11-27",
+  "captured": "2026-11-30",
   "pages": [
     {
       "page": "https://www.nps.gov/index.htm",
@@ -14,7 +14,6 @@
         "Google Ads (Google)"
       ],
       "stillShows": [
-        "Google Analytics (Google)",
         "U.S. General Services Administration",
         "Crazy Egg",
         "Google Ads (Google)"
@@ -23,39 +22,39 @@
         "panels": [],
         "ghosts": [
           {
-            "left": 1171,
+            "left": 1296,
             "top": 24,
-            "right": 1195,
+            "right": 1320,
             "bottom": 48
           },
           {
-            "left": 959,
+            "left": 1176,
             "top": 28,
-            "right": 975,
+            "right": 1192,
             "bottom": 44
           },
           {
-            "left": 744,
+            "left": 962,
             "top": 24,
-            "right": 768,
+            "right": 986,
             "bottom": 48
           },
           {
-            "left": 535,
+            "left": 751,
             "top": 28,
-            "right": 551,
+            "right": 767,
             "bottom": 44
           },
           {
-            "left": 322,
+            "left": 539,
             "top": 28,
-            "right": 338,
+            "right": 555,
             "bottom": 44
           },
           {
-            "left": 102,
+            "left": 321,
             "top": 24,
-            "right": 126,
+            "right": 345,
             "bottom": 48
           }
         ],
@@ -82,39 +81,39 @@
         "ghosts": [
           {
             "left": 0,
-            "top": 100,
+            "top": 107,
             "right": 54,
-            "bottom": 154
+            "bottom": 161
           },
           {
             "left": 1226,
-            "top": 193,
+            "top": 199,
             "right": 1280,
-            "bottom": 247
+            "bottom": 253
           },
           {
             "left": 0,
-            "top": 286,
+            "top": 292,
             "right": 54,
-            "bottom": 340
+            "bottom": 346
           },
           {
             "left": 1226,
-            "top": 379,
+            "top": 385,
             "right": 1280,
-            "bottom": 433
+            "bottom": 439
           },
           {
             "left": 0,
-            "top": 472,
+            "top": 478,
             "right": 54,
-            "bottom": 526
+            "bottom": 532
           },
           {
             "left": 1226,
-            "top": 565,
+            "top": 571,
             "right": 1280,
-            "bottom": 619
+            "bottom": 625
           }
         ],
         "named": 3
